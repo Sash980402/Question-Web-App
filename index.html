@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Web Quiz App</h1>
+    </header>
+    <section id="instructions">
+        <h2>How to Use</h2>
+        <p>Welcome! This is a simple web-based quiz app. You can view all questions in the table below, or try the quiz modes using the buttons. Your progress and feedback will be shown as you answer questions. Good luck!</p>
+    </section>
+    <main>
+        <section id="question-table-section">
+            <table id="tbl" border="1" aria-label="Questions Table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>QUESTION</th>
+                        <th>OPTIONS</th>
+                        <th>ANSWER</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Table rows will be injected by JS -->
+                </tbody>
+            </table>
+        </section>
+        <section id="quiz-controls">
+            <div class="quiz-mode">
+                <button onclick="next()" id="next">Quiz Mode 1</button>
+                <div id="nextid"></div>
+            </div>
+            <div class="quiz-mode">
+                <button onclick="next1()" id="next1">Quiz Mode 2</button>
+                <div id="nextid1"></div>
+            </div>
+            <div class="quiz-mode">
+                <button onclick="next2()" id="next2">Quiz Mode 3</button>
+                <div id="nextid2"></div>
+                <div id="nextid3"></div>
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
